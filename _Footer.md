@@ -1,0 +1,1 @@
+Proyecto para importar tableros de Trello y poder visualizarlos
